@@ -1,0 +1,99 @@
+{
+  "updated_tpe": "2026/11/29 12:38",
+  "symbol": "BTCUSDT.P",
+  "source": "Binance 現貨 K 線 + Bitget 永續指標",
+  "price": 59291.1,
+  "change_24h_pct": -1.17,
+  "rsi_4h": 40.8,
+  "atr_4h": 835,
+  "atr_1d": 2699,
+  "daily_trend": "空頭",
+  "resistance": [
+    {
+      "name": "R1",
+      "lo": 62006,
+      "hi": 62249,
+      "touches": 5,
+      "note": "5次觸碰",
+      "strength": "★★★"
+    },
+    {
+      "name": "R2",
+      "lo": 63905,
+      "hi": 64081,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★☆☆"
+    },
+    {
+      "name": "R3",
+      "lo": 64530,
+      "hi": 64676,
+      "touches": 2,
+      "note": "2次觸碰・15日POC 64,941",
+      "strength": "★★☆"
+    },
+    {
+      "name": "R4",
+      "lo": 65447,
+      "hi": 65696,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★☆☆"
+    }
+  ],
+  "support": [
+    {
+      "name": "S1",
+      "lo": 58769,
+      "hi": 58935,
+      "touches": 3,
+      "note": "3次觸碰・7日VAL 59,126・日樞紐S1",
+      "strength": "★★☆"
+    },
+    {
+      "name": "S2",
+      "lo": 57227,
+      "hi": 57373,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★★☆"
+    },
+    {
+      "name": "S3",
+      "lo": 55057,
+      "hi": 55203,
+      "touches": 2,
+      "note": "2次觸碰・30日低",
+      "strength": "★★☆"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "情境 A｜區間震盪",
+      "probability_pct": 45,
+      "trigger": "觸發：4H 收盤維持在 58,769 – 62,249 之間",
+      "plan": [
+        "多方：59,018 進場 · SL 58,351 · TP1 62,006 · TP2 62,249　（R:R 1:4.5 · 1:4.8）",
+        "空方：61,922 進場 · SL 62,667 · TP1 58,935 · TP2 58,769　（R:R 1:4.0 · 1:4.2）"
+      ]
+    },
+    {
+      "title": "情境 B｜向上突破",
+      "probability_pct": 15,
+      "trigger": "觸發：4H 收盤站上 62,249（回踩不破再進場，避免假突破）",
+      "plan": [
+        "進場 62,458 · SL 61,588 · TP1 63,905 · TP2 64,081（R:R 1:1.7 · 1:1.9）"
+      ]
+    },
+    {
+      "title": "情境 C｜向下破位",
+      "probability_pct": 40,
+      "trigger": "觸發：4H 收盤跌破 58,769（反抽不過前低再進場）",
+      "plan": [
+        "進場 58,560 · SL 59,352 · TP1 57,373 · TP2 57,227（R:R 1:1.5 · 1:1.7）"
+      ]
+    }
+  ],
+  "disclaimer": "SNR 技術面統計結果，非投資建議。"
+}
