@@ -1,0 +1,107 @@
+{
+  "updated_tpe": "2026/11/30 13:08",
+  "symbol": "BTCUSDT.P",
+  "source": "Binance 現貨 K 線 + Bitget 永續指標",
+  "price": 60584.7,
+  "change_24h_pct": 1.98,
+  "rsi_4h": 55.3,
+  "atr_4h": 958,
+  "atr_1d": 2741,
+  "daily_trend": "空頭",
+  "resistance": [
+    {
+      "name": "R1",
+      "lo": 60914,
+      "hi": 61082,
+      "touches": 2,
+      "note": "2次觸碰・7日VAH 61,134・日樞紐R1",
+      "strength": "★☆☆"
+    },
+    {
+      "name": "R2",
+      "lo": 62006,
+      "hi": 62249,
+      "touches": 5,
+      "note": "5次觸碰",
+      "strength": "★★★"
+    },
+    {
+      "name": "R3",
+      "lo": 63905,
+      "hi": 64081,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★☆☆"
+    },
+    {
+      "name": "R4",
+      "lo": 64519,
+      "hi": 64687,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★★☆"
+    }
+  ],
+  "support": [
+    {
+      "name": "S1",
+      "lo": 58768,
+      "hi": 58935,
+      "touches": 3,
+      "note": "3次觸碰・7日VAL 58,578",
+      "strength": "★★☆"
+    },
+    {
+      "name": "S2",
+      "lo": 58153,
+      "hi": 58321,
+      "touches": 1,
+      "note": "1次觸碰・7日VAL 58,578・日樞紐S1",
+      "strength": "★☆☆"
+    },
+    {
+      "name": "S3",
+      "lo": 57217,
+      "hi": 57384,
+      "touches": 2,
+      "note": "2次觸碰・日樞紐S2",
+      "strength": "★★☆"
+    },
+    {
+      "name": "S4",
+      "lo": 55046,
+      "hi": 55214,
+      "touches": 2,
+      "note": "2次觸碰・30日低",
+      "strength": "★★☆"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "情境 A｜區間震盪",
+      "probability_pct": 48,
+      "trigger": "觸發：4H 收盤維持在 58,768 – 61,082 之間",
+      "plan": [
+        "多方：59,031 進場 · SL 58,289 · TP1 60,914 · TP2 61,082　（R:R 1:2.5 · 1:2.8）",
+        "空方：60,818 進場 · SL 61,561 · TP1 58,935 · TP2 58,768　（R:R 1:2.5 · 1:2.8）"
+      ]
+    },
+    {
+      "title": "情境 B｜向上突破",
+      "probability_pct": 20,
+      "trigger": "觸發：4H 收盤站上 61,082（回踩不破再進場，避免假突破）",
+      "plan": [
+        "進場 61,321 · SL 60,751 · TP1 62,006 · TP2 62,249（R:R 1:1.2 · 1:1.6）"
+      ]
+    },
+    {
+      "title": "情境 C｜向下破位",
+      "probability_pct": 32,
+      "trigger": "觸發：4H 收盤跌破 58,768（反抽不過前低再進場）",
+      "plan": [
+        "進場 58,528 · SL 58,701 · TP1 58,321 · TP2 58,153（R:R 1:1.2 · 1:2.2）"
+      ]
+    }
+  ],
+  "disclaimer": "SNR 技術面統計結果，非投資建議。"
+}
