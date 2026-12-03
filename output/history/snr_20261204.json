@@ -1,0 +1,91 @@
+{
+  "updated_tpe": "2026/12/04 06:51",
+  "symbol": "BTCUSDT.P",
+  "source": "Binance 現貨 K 線 + Bitget 永續指標",
+  "price": 53846.3,
+  "change_24h_pct": -9.16,
+  "rsi_4h": 37.1,
+  "atr_4h": 1854,
+  "atr_1d": 3191,
+  "daily_trend": "空頭",
+  "resistance": [
+    {
+      "name": "R1",
+      "lo": 54968,
+      "hi": 55292,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★★☆"
+    },
+    {
+      "name": "R2",
+      "lo": 57300,
+      "hi": 58935,
+      "touches": 8,
+      "note": "8次觸碰・7日POC 59,543・日樞紐S1",
+      "strength": "★★★"
+    },
+    {
+      "name": "R3",
+      "lo": 59915,
+      "hi": 61622,
+      "touches": 8,
+      "note": "8次觸碰・7日POC 59,543・日樞紐P",
+      "strength": "★★★"
+    },
+    {
+      "name": "R4",
+      "lo": 61965,
+      "hi": 62290,
+      "touches": 5,
+      "note": "5次觸碰・7日VAH 62,249",
+      "strength": "★★★"
+    }
+  ],
+  "support": [
+    {
+      "name": "S1",
+      "lo": 50601,
+      "hi": 51157,
+      "touches": 0,
+      "note": "ATR 投射（該方向無歷史點位）",
+      "strength": "★☆☆"
+    },
+    {
+      "name": "S2",
+      "lo": 47356,
+      "hi": 47912,
+      "touches": 0,
+      "note": "ATR 投射（該方向無歷史點位）",
+      "strength": "★☆☆"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "情境 A｜區間震盪",
+      "probability_pct": 45,
+      "trigger": "觸發：4H 收盤維持在 50,601 – 55,292 之間",
+      "plan": [
+        "多方：51,343 進場 · SL 49,674 · TP1 54,968 · TP2 55,292　（R:R 1:2.2 · 1:2.4）",
+        "空方：54,782 進場 · SL 56,220 · TP1 51,157 · TP2 50,601　（R:R 1:2.5 · 1:2.9）"
+      ]
+    },
+    {
+      "title": "情境 B｜向上突破",
+      "probability_pct": 15,
+      "trigger": "觸發：4H 收盤站上 55,292（回踩不破再進場，避免假突破）",
+      "plan": [
+        "進場 55,756 · SL 54,469 · TP1 57,300 · TP2 58,935（R:R 1:1.2 · 1:2.5）"
+      ]
+    },
+    {
+      "title": "情境 C｜向下破位",
+      "probability_pct": 40,
+      "trigger": "觸發：4H 收盤跌破 50,601（反抽不過前低再進場）",
+      "plan": [
+        "進場 50,137 · SL 52,085 · TP1 47,912 · TP2 47,356（R:R 1:1.1 · 1:1.4）"
+      ]
+    }
+  ],
+  "disclaimer": "SNR 技術面統計結果，非投資建議。"
+}
