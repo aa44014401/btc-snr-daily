@@ -1,0 +1,75 @@
+{
+  "updated_tpe": "2026/12/06 12:52",
+  "symbol": "BTCUSDT.P",
+  "source": "Binance 現貨 K 線 + Bitget 永續指標",
+  "price": 44308.9,
+  "change_24h_pct": -0.34,
+  "rsi_4h": 30.0,
+  "atr_4h": 2217,
+  "atr_1d": 3728,
+  "daily_trend": "空頭",
+  "resistance": [
+    {
+      "name": "R1",
+      "lo": 50661,
+      "hi": 51049,
+      "touches": 1,
+      "note": "1次觸碰",
+      "strength": "★★★"
+    },
+    {
+      "name": "R2",
+      "lo": 54264,
+      "hi": 54929,
+      "touches": 0,
+      "note": "ATR 投射（該方向無歷史點位）",
+      "strength": "★★☆"
+    }
+  ],
+  "support": [
+    {
+      "name": "S1",
+      "lo": 41806,
+      "hi": 42194,
+      "touches": 1,
+      "note": "1次觸碰",
+      "strength": "★★★"
+    },
+    {
+      "name": "S2",
+      "lo": 40639,
+      "hi": 41027,
+      "touches": 1,
+      "note": "1次觸碰・7日VAL 40,833・日樞紐S1",
+      "strength": "★★★"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "情境 A｜區間震盪",
+      "probability_pct": 45,
+      "trigger": "觸發：4H 收盤維持在 41,806 – 51,049 之間",
+      "plan": [
+        "多方：42,416 進場 · SL 40,697 · TP1 50,661 · TP2 51,049　（R:R 1:4.8 · 1:5.0）",
+        "空方：50,439 進場 · SL 52,158 · TP1 42,194 · TP2 41,806　（R:R 1:4.8 · 1:5.0）"
+      ]
+    },
+    {
+      "title": "情境 B｜向上突破",
+      "probability_pct": 15,
+      "trigger": "觸發：4H 收盤站上 51,049（回踩不破再進場，避免假突破）",
+      "plan": [
+        "進場 51,603 · SL 49,552 · TP1 54,264 · TP2 54,929（R:R 1:1.3 · 1:1.6）"
+      ]
+    },
+    {
+      "title": "情境 C｜向下破位",
+      "probability_pct": 40,
+      "trigger": "觸發：4H 收盤跌破 41,806（反抽不過前低再進場）",
+      "plan": [
+        "進場 41,252 · SL 41,439 · TP1 41,027 · TP2 40,639（R:R 1:1.2 · 1:3.3）"
+      ]
+    }
+  ],
+  "disclaimer": "SNR 技術面統計結果，非投資建議。"
+}
