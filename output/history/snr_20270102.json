@@ -1,0 +1,107 @@
+{
+  "updated_tpe": "2027/01/02 12:03",
+  "symbol": "BTCUSDT.P",
+  "source": "Binance 現貨 K 線 + Bitget 永續指標",
+  "price": 47240.0,
+  "change_24h_pct": -4.02,
+  "rsi_4h": 34.8,
+  "atr_4h": 816,
+  "atr_1d": 2429,
+  "daily_trend": "空頭",
+  "resistance": [
+    {
+      "name": "R1",
+      "lo": 47442,
+      "hi": 47703,
+      "touches": 6,
+      "note": "6次觸碰・7日VAL 47,863",
+      "strength": "★★★"
+    },
+    {
+      "name": "R2",
+      "lo": 48688,
+      "hi": 48874,
+      "touches": 5,
+      "note": "5次觸碰・日樞紐R1・4H EMA20",
+      "strength": "★★★"
+    },
+    {
+      "name": "R3",
+      "lo": 50419,
+      "hi": 50705,
+      "touches": 3,
+      "note": "3次觸碰・日樞紐R2・4H EMA200",
+      "strength": "★★☆"
+    },
+    {
+      "name": "R4",
+      "lo": 51620,
+      "hi": 51763,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★★☆"
+    }
+  ],
+  "support": [
+    {
+      "name": "S1",
+      "lo": 45649,
+      "hi": 46191,
+      "touches": 6,
+      "note": "6次觸碰・日樞紐S1",
+      "strength": "★★★"
+    },
+    {
+      "name": "S2",
+      "lo": 44397,
+      "hi": 44539,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★★☆"
+    },
+    {
+      "name": "S3",
+      "lo": 42436,
+      "hi": 42578,
+      "touches": 2,
+      "note": "2次觸碰",
+      "strength": "★★☆"
+    },
+    {
+      "name": "S4",
+      "lo": 40761,
+      "hi": 40904,
+      "touches": 2,
+      "note": "2次觸碰・30日低",
+      "strength": "★★☆"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "情境 A｜區間震盪",
+      "probability_pct": 45,
+      "trigger": "觸發：4H 收盤維持在 45,649 – 47,703 之間",
+      "plan": [
+        "多方：46,273 進場 · SL 45,241 · TP1 47,442 · TP2 47,703　（R:R 1:1.1 · 1:1.4）",
+        "空方：47,361 進場 · SL 48,112 · TP1 46,191 · TP2 45,649　（R:R 1:1.6 · 1:2.3）"
+      ]
+    },
+    {
+      "title": "情境 B｜向上突破",
+      "probability_pct": 15,
+      "trigger": "觸發：4H 收盤站上 47,703（回踩不破再進場，避免假突破）",
+      "plan": [
+        "進場 47,907 · SL 47,257 · TP1 48,688 · TP2 48,874（R:R 1:1.2 · 1:1.5）"
+      ]
+    },
+    {
+      "title": "情境 C｜向下破位",
+      "probability_pct": 40,
+      "trigger": "觸發：4H 收盤跌破 45,649（反抽不過前低再進場）",
+      "plan": [
+        "進場 45,445 · SL 46,200 · TP1 44,539 · TP2 44,397（R:R 1:1.2 · 1:1.4）"
+      ]
+    }
+  ],
+  "disclaimer": "SNR 技術面統計結果，非投資建議。"
+}
